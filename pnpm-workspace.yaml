@@ -1,0 +1,8 @@
+packages:
+  - .
+
+overrides:
+  # Remove once upstream accepts a patched minimatch 11 release.
+  # Older glob expects RegExp entries and cannot handle minimatch 11 matchers.
+  glob@>=10 <14: ^15.0.9
+  minimatch@>=9 <11.0.10: ^11.0.19
